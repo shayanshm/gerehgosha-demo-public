@@ -2,6 +2,7 @@
   "name": "demo-ts-cli",
   "version": "1.0.0",
   "type": "module",
+  "packageManager": "pnpm@9.15.0",
   "main": "./dist/math.js",
   "bin": {
     "demo-ts-cli": "./dist/cli.js"
