@@ -1,0 +1,18 @@
+{
+  "name": "demo-ts-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/math.js",
+  "bin": {
+    "demo-ts-cli": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test:unit": "vitest run test/unit.test.ts",
+    "test:cli": "vitest run test/cli.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.8.2",
+    "vitest": "3.2.7"
+  }
+}
